@@ -1,0 +1,93 @@
+{
+  "@@locale": "en",
+  "appTitle": "Expense Tracker",
+  "tabExpenses": "Expenses",
+  "tabStats": "Statistics",
+  "tabBudget": "Budget",
+  "tabSettings": "Settings",
+  "addExpense": "Add expense",
+  "editExpense": "Edit expense",
+  "fieldTitle": "Title",
+  "fieldAmount": "Amount",
+  "fieldCategory": "Category",
+  "fieldDate": "Date",
+  "fieldNote": "Note (optional)",
+  "save": "Save",
+  "delete": "Delete",
+  "cancel": "Cancel",
+  "undo": "Undo",
+  "retry": "Retry",
+  "expenseDeleted": "Expense deleted",
+  "deleteConfirmTitle": "Delete this expense?",
+  "noExpenses": "No expenses this month",
+  "noExpensesHint": "Tap + to add your first one.",
+  "filterAll": "All",
+  "monthTotal": "Total",
+  "errorGeneric": "Something went wrong",
+  "expenseNotFound": "Expense not found",
+  "validationRequired": "Required",
+  "validationAmount": "Enter a valid amount, e.g. 12.50",
+  "categoryFood": "Food",
+  "categoryTransport": "Transport",
+  "categoryHousing": "Housing",
+  "categoryBills": "Bills",
+  "categoryHealth": "Health",
+  "categoryShopping": "Shopping",
+  "categoryEntertainment": "Entertainment",
+  "categoryEducation": "Education",
+  "categoryOther": "Other",
+  "statsByCategory": "By category",
+  "statsDaily": "Daily spending",
+  "statsHistory": "Last 6 months",
+  "statsNoData": "No data for this month",
+  "statsVsPrevious": "{percent} vs last month",
+  "@statsVsPrevious": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "budgetTitle": "Monthly budget",
+  "budgetNotSet": "No budget set",
+  "budgetNotSetHint": "Set a monthly limit to get alerts as you approach it.",
+  "budgetSet": "Set budget",
+  "budgetEdit": "Change budget",
+  "budgetClear": "Remove budget",
+  "budgetSpent": "Spent",
+  "budgetRemaining": "Remaining",
+  "budgetOver": "Over budget by",
+  "budgetUsed": "{percent} of budget used",
+  "@budgetUsed": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "budgetWarningAlert": "You have used {percent} of your monthly budget. {remaining} left.",
+  "@budgetWarningAlert": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      },
+      "remaining": {
+        "type": "String"
+      }
+    }
+  },
+  "budgetExceededAlert": "You are over your monthly budget by {amount}.",
+  "@budgetExceededAlert": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsLanguage": "Language",
+  "settingsTheme": "Theme",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "currencySymbol": "EGP"
+}
